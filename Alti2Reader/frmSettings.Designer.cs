@@ -1067,10 +1067,10 @@
             // dtpEarliestJump
             // 
             resources.ApplyResources(this.dtpEarliestJump, "dtpEarliestJump");
-            this.dtpEarliestJump.MaxDate = new System.DateTime(2017, 7, 31, 0, 0, 0, 0);
-            this.dtpEarliestJump.MinDate = new System.DateTime(2007, 1, 1, 0, 0, 0, 0);
+            this.dtpEarliestJump.MaxDate = new System.DateTime(2099, 12, 31, 0, 0, 0, 0);
+            this.dtpEarliestJump.MinDate = new System.DateTime(2000, 1, 1, 0, 0, 0, 0);
             this.dtpEarliestJump.Name = "dtpEarliestJump";
-            this.dtpEarliestJump.Value = new System.DateTime(2007, 1, 1, 0, 0, 0, 0);
+            this.dtpEarliestJump.Value = new System.DateTime(2000, 1, 1, 0, 0, 0, 0);
             // 
             // btnCancel
             // 
